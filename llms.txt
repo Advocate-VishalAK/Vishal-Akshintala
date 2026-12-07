@@ -19,6 +19,7 @@ Vishal Akshintala represents clients in litigation before Telangana courts and r
 
 ## Articles
 
+- [What a privacy lawyer actually does (personal)](https://vishalakshintala.in/insight-what-a-privacy-lawyer-does.html): What does a privacy lawyer actually do? Friends ask me this, and so do law students. Here is the honest answer, from my own work.
 - [OAIC on VIQ Solutions — subcontractor staff given access to court recordings in error](https://vishalakshintala.in/insight-oaic-viq-court-recordings-access.html): The data never left Australian servers. The access problem was still real.
 - [AI and fake citations — what the High Court told lawyers (Ayinde / Al-Haroun)](https://vishalakshintala.in/insight-ai-fake-citations.html): Law, decoded: 45 citations went before the court. 18 of those cases did not exist.
 - [Norway fines Xandr €8.6m — relying on a partner's consent](https://vishalakshintala.in/insight-xandr-grindr-borrowed-consent.html): The app collected the consent. The ad platform paid the fine.
