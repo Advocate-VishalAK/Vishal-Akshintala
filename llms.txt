@@ -19,6 +19,7 @@ Vishal Akshintala represents clients in litigation before Telangana courts and r
 
 ## Articles
 
+- [Plain-text passwords — CNIL €5m fine (France) vs Indian law](https://vishalakshintala.in/insight-plain-text-passwords-france-vs-india.html): Law, decoded: say you made an account on a website. Someone at the company could open the database and read your password.
 - [EDPB Guidelines 04/2026 — fines vs other corrective powers](https://vishalakshintala.in/insight-edpb-fines-vs-reprimands.html): A reprimand or a fine? The EDPB has written down how a regulator should choose.
 - [What a privacy lawyer actually does (personal)](https://vishalakshintala.in/insight-what-a-privacy-lawyer-does.html): What does a privacy lawyer actually do? Friends ask me this, and so do law students. Here is the honest answer, from my own work.
 - [OAIC on VIQ Solutions — subcontractor staff given access to court recordings in error](https://vishalakshintala.in/insight-oaic-viq-court-recordings-access.html): The data never left Australian servers. The access problem was still real.
