@@ -19,6 +19,7 @@ Vishal Akshintala represents clients in litigation before Telangana courts and r
 
 ## Articles
 
+- [Cyber SOS — sextortion after a recorded video call, the law and the first four steps](https://vishalakshintala.in/insight-sextortion-first-steps.html): Cyber SOS: video call record karke koi blackmail kar raha hai? Paisa mat do. Pehle yeh 4 kaam karo.
 - [Cyber cases, old → new sections (IPC→BNS, CrPC→BNSS, Evidence Act→BSA)](https://vishalakshintala.in/insight-cyber-cases-old-new-sections.html): Law, decoded: the FIR says BNS 318(4). Your notes, and the older judgments you read, still say IPC 420.
 - [Data breach in India — CERT-In's 6 hours today, DPDP rule 7 from 13 May 2027](https://vishalakshintala.in/insight-data-breach-6-hours.html): Law, decoded: company ka customer data leak ho gaya? Pehle yeh jaano: CERT-In ko batane ki ghadi 6 ghante ki hai.
 - [EU Cyber Resilience Act — first standards, EN 40000-1-1 and EN 40000-1-2](https://vishalakshintala.in/insight-cra-first-standard-en-40000.html): If your device or app connects to anything and is on the EU market, the first standard on what "secure by design" means in practice was published on 18…
