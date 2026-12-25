@@ -19,6 +19,7 @@ Vishal Akshintala represents clients in litigation before Telangana courts and r
 
 ## Articles
 
+- [EU AI Act — the new ban on AI that generates non-consensual intimate images and CSAM (applies 2 Dec 2026)](https://vishalakshintala.in/insight-ai-act-intimate-deepfake-ban.html): Your app edits photos or makes images. Since 2 December, the EU AI Act has a new question for it.
 - [Cyber SOS — sextortion after a recorded video call, the law and the first four steps](https://vishalakshintala.in/insight-sextortion-first-steps.html): Cyber SOS: video call record karke koi blackmail kar raha hai? Paisa mat do. Pehle yeh 4 kaam karo.
 - [Cyber cases, old → new sections (IPC→BNS, CrPC→BNSS, Evidence Act→BSA)](https://vishalakshintala.in/insight-cyber-cases-old-new-sections.html): Law, decoded: the FIR says BNS 318(4). Your notes, and the older judgments you read, still say IPC 420.
 - [Data breach in India — CERT-In's 6 hours today, DPDP rule 7 from 13 May 2027](https://vishalakshintala.in/insight-data-breach-6-hours.html): Law, decoded: company ka customer data leak ho gaya? Pehle yeh jaano: CERT-In ko batane ki ghadi 6 ghante ki hai.
