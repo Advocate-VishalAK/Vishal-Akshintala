@@ -19,6 +19,7 @@ Vishal Akshintala represents clients in litigation before Telangana courts and r
 
 ## Articles
 
+- [Cyber SOS — "digital arrest" is not a procedure in law; what a real arrest and police notice look like, and what to do](https://vishalakshintala.in/insight-digital-arrest-no-such-thing.html): Cyber SOS: video call pe "police" bole "aap digital arrest mein ho"? Aisa koi arrest hota hi nahi. Call kaato, 1930 pe report karo.
 - [EU AI Act — the new ban on AI that generates non-consensual intimate images and CSAM (applies 2 Dec 2026)](https://vishalakshintala.in/insight-ai-act-intimate-deepfake-ban.html): Your app edits photos or makes images. Since 2 December, the EU AI Act has a new question for it.
 - [Cyber SOS — sextortion after a recorded video call, the law and the first four steps](https://vishalakshintala.in/insight-sextortion-first-steps.html): Cyber SOS: video call record karke koi blackmail kar raha hai? Paisa mat do. Pehle yeh 4 kaam karo.
 - [Cyber cases, old → new sections (IPC→BNS, CrPC→BNSS, Evidence Act→BSA)](https://vishalakshintala.in/insight-cyber-cases-old-new-sections.html): Law, decoded: the FIR says BNS 318(4). Your notes, and the older judgments you read, still say IPC 420.
